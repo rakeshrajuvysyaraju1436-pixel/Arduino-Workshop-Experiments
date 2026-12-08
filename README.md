@@ -12,20 +12,6 @@ A collection of Arduino experiments and basic embedded systems projects. Each ex
 - DC motor, stepper motor and servo motor control
 - Home automation
 
-## Experiments
-
-| No. | Experiment | Status |
-|-----|------------|--------|
-| 1 | LED, Push Button and Bluetooth | Completed |
-| 2 | PWM LED control | Planned |
-| 3 | 7 Segment and LCD display | Planned |
-| 4 | Temperature and humidity sensor | Planned |
-| 5 | Temperature based motor control | Planned |
-| 6 | Motor control using push buttons | Planned |
-| 7 | Motor speed control using potentiometer | Planned |
-| 8 | Stepper motor control | Planned |
-| 10 | Servo motor control | Planned |
-| 12 | Home automation | Planned |
 
 ## Hardware Used
 Arduino Uno, LEDs, sensors, motors, HC-05 Bluetooth module
