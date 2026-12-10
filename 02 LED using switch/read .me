@@ -1,0 +1,51 @@
+# Push Button Interfacing with Arduino
+
+## Aim
+To interface a push button with an Arduino Uno and control an LED. The LED turns ON when the push button is pressed and turns OFF when it is released.
+
+## Components Required
+- Arduino Uno
+- Push Button
+- LED
+- 220Ω Resistor
+- Breadboard
+- Jumper Wires
+- USB Cable
+
+## Pin Connections
+
+| Component | Arduino Pin |
+|---|---|
+| Push Button | Digital Pin 2 |
+| LED Anode (+) | Digital Pin 13 |
+| LED Cathode (-) | GND through 220Ω resistor |
+| Push Button other terminal | GND |
+
+## Working Principle
+- The push button is connected to digital pin 2.
+- The LED is connected to digital pin 13.
+- The internal pull-up resistor is enabled using `INPUT_PULLUP`.
+- When the button is pressed, the input reads LOW and the LED turns ON.
+- When the button is released, the input reads HIGH and the LED turns OFF.
+
+## Expected Output
+
+| Button Condition | LED Status |
+|---|---|
+| Pressed | ON |
+| Released | OFF |
+
+## Result
+Successfully interfaced a push button with Arduino Uno to control an LED.
+
+## Learning Outcomes
+- Understanding digital input and output.
+- Learning push button interfacing.
+- Understanding the INPUT_PULLUP concept.
+- Controlling an LED using Arduino.
+
+## Software Used
+- Arduino IDE
+
+## Hardware Used
+- Arduino Uno
